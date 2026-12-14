@@ -1,0 +1,19 @@
+{
+  "name": "MarketLab V3 — Learn Investing",
+  "short_name": "MarketLab",
+  "description": "Learn investing and practice with paper trades — educational simulator",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b121a",
+  "theme_color": "#0b121a",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
